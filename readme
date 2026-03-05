@@ -1,0 +1,19 @@
+# Lab 1 - Java Setup & GitHub Push
+
+## Student Info
+Name: Muhammad Tulaib
+Roll No: 59290
+
+## How to Run
+1. Open project in IntelliJ or Eclipse
+2. Run StudentReport.java
+
+## Sample Output
+----- Student Report -----
+Name: Muhammad Tulaib
+Roll No: 59290
+Marks: 80, 72, 91
+Total: 29/300
+Percentage: 99.00%
+Grade: B
+--------------------------
